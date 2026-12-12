@@ -1,48 +1,48 @@
 {
   "commit": "abcc3f86cb19c971304590ba5d004775f5de7e80",
-  "generated_at": "2026-12-06T09:22:43Z",
+  "generated_at": "2026-12-12T16:14:34Z",
   "performance": {
     "benchmark_version": 1,
     "benchmarks": {
       "arrayRandom": {
         "checksum": "-2288487891715278",
-        "duration_ns": 319614000
+        "duration_ns": 453383000
       },
       "arraySequential": {
         "checksum": "0",
-        "duration_ns": 29482000
+        "duration_ns": 23735000
       },
       "hashMapChurn": {
         "checksum": "49941",
-        "duration_ns": 92870000
+        "duration_ns": 98849000
       },
       "intArithmetic": {
         "checksum": "1307491170054",
-        "duration_ns": 130479000
+        "duration_ns": 114474000
       },
       "longArithmetic": {
         "checksum": "6887886960473257608",
-        "duration_ns": 77893000
+        "duration_ns": 71496000
       },
       "mathTranscendental": {
         "checksum": "4729652805076374709",
-        "duration_ns": 396743000
+        "duration_ns": 322845000
       },
       "objectAllocation": {
         "checksum": "2999790376128",
-        "duration_ns": 348998000
+        "duration_ns": 906276000
       },
       "quicksort": {
         "checksum": "809667393311589960",
-        "duration_ns": 146758000
+        "duration_ns": 135340000
       },
       "recursion": {
         "checksum": "33385282",
-        "duration_ns": 223725000
+        "duration_ns": 176610000
       },
       "stringBuilding": {
         "checksum": "-609121604069",
-        "duration_ns": 133262000
+        "duration_ns": 175911000
       }
     },
     "method": "minimum of five measured runs after three in-process warm-ups",
@@ -52,7 +52,7 @@
     "suite_checksum": 0
   },
   "port": "mac-native",
-  "run_url": "https://github.com/ddyer0/CodenameOne/actions/runs/47630626881",
+  "run_url": "https://github.com/ddyer0/CodenameOne/actions/runs/48992881639",
   "schema_version": 1,
   "suite_finished": true,
   "summary": {
